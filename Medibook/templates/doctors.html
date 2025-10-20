@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>MediBook — Doctors</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/ss.css') }}">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo"><i class="fas fa-stethoscope"></i><span>MediBook</span></div>
+                <div class="nav-links">
+                    <a href="home.html">Home</a>
+                    <a href="doctors.html">Doctors</a>
+                    <a href="features.html">Features</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="auth-buttons">
+                    <button class="btn btn-outline">Login</button>
+                    <button class="btn btn-primary">Sign Up</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="doctors" id="doctors">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Top Specialists</h2>
+                <p>Book an appointment with our verified and experienced healthcare professionals</p>
+            </div>
+            <div class="doctor-grid">
+                <!-- doctor cards -->
+                <div class="doctor-card">
+                    <div class="doctor-img"><i class="fas fa-user-md"></i></div>
+                    <div class="doctor-info">
+                        <h3>Dr. Sarah Johnson</h3>
+                        <div class="doctor-specialty">Cardiologist</div>
+                        <div class="doctor-rating"><i class="fas fa-star"></i><span>4.5 (128)</span></div>
+                        <div class="doctor-availability"><span><i class="far fa-clock"></i> Mon-Fri 9am-5pm</span></div>
+                        <button class="btn btn-primary" style="width:100%;">Book Appointment</button>
+                    </div>
+                </div>
+
+                <div class="doctor-card">
+                    <div class="doctor-img"><i class="fas fa-user-md"></i></div>
+                    <div class="doctor-info">
+                        <h3>Dr. Michael Chen</h3>
+                        <div class="doctor-specialty">Dermatologist</div>
+                        <div class="doctor-rating"><i class="fas fa-star"></i><span>4.0 (96)</span></div>
+                        <div class="doctor-availability"><span><i class="far fa-clock"></i> Tue-Sat 10am-6pm</span></div>
+                        <button class="btn btn-primary" style="width:100%;">Book Appointment</button>
+                    </div>
+                </div>
+
+                <div class="doctor-card">
+                    <div class="doctor-img"><i class="fas fa-user-md"></i></div>
+                    <div class="doctor-info">
+                        <h3>Dr. Emily Rodriguez</h3>
+                        <div class="doctor-specialty">Pediatrician</div>
+                        <div class="doctor-rating"><i class="fas fa-star"></i><span>5.0 (204)</span></div>
+                        <div class="doctor-availability"><span><i class="far fa-clock"></i> Mon-Thu 8am-4pm</span></div>
+                        <button class="btn btn-primary" style="width:100%;">Book Appointment</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container"><div class="copyright"><p>&copy; 2023 MediBook. All rights reserved.</p></div></div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/ss.js') }}"></script>
+</body>
+</html>
